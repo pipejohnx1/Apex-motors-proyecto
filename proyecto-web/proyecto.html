@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Apex Motors: concesionario de coches de gama media y alta.">
+    <title>Apex Motors</title>
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="stylesheet" href="proyecto.css">
+</head>
+<body>
+
+    <!-- w3schools -->
+<button onclick="document.getElementById('id01').style.display='block'">Login</button>
+
+<div id="id01" class="modal">
+  <span onclick="document.getElementById('id01').style.display='none'"
+class="close">&times;</span>
+
+  <form class="modal-content animate">
+    <div class="imgcontainer">
+      <img src="logo2.jpg" alt="Avatar" class="avatar">
+    </div>
+
+    <div class="container">
+      <label for="uname"><b>usuario</b></label>
+      <input type="text" placeholder="Introduce tu usuario" name="uname" required>
+
+      <label for="psw"><b>contraseña</b></label>
+      <input type="password" placeholder="Introduce tu contraseña" name="psw" required>
+
+      <button type="submit">iniciar sesion</button>
+      <label>
+        <input type="checkbox" checked="checked" name="remember"> recuerdame
+      </label>
+    </div>
+
+    <div class="container" style="background-color:#f1f1f1">
+      <button type="button" onclick="document.getElementById('id01').style.display='none'" class="cancelbtn">Canelar</button>
+      <span class="psw">Olvidado tu contraseña</span>
+    </div>
+  </form>
+</div>
+    
+    <header class="cabecera" id="inicio">
+        <a href="#inicio" class="logo-enlace">
+            <img src="apex_motor.jpg" alt="Logotipo de Apex Motors" class="logo-principal">
+        </a>
+
+        <nav class="menu">
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#galeria">Modelos</a></li>
+                <li><a href="#precios">Precios</a></li>
+                <li><a href="#multimedia">Multimedia</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="portada">
+            <video class="video-fondo" autoplay muted loop playsinline>
+                <source src="fondo.mp4" type="video/mp4">
+            </video>
+            <div class="portada-texto">
+                <h1>Apex Motors</h1>
+                <p>Conduce el coche que mereces</p>
+            </div>
+        </section>
+
+        <section class="seccion" id="nosotros">
+            <h2>Sobre nosotros</h2>
+
+            <div class="columnas">
+                <p>En Apex Motors llevamos más de 20 años ofreciendo vehículos de gama media y alta a conductores exigentes. Nuestro objetivo es que cada cliente encuentre el coche que encaja con su estilo de vida, con total transparencia en precios y condiciones.</p>
+                <p>Trabajamos con las mejores marcas del mercado y cada vehículo pasa una revisión de más de 100 puntos antes de la entrega. Además, contamos con financiación a medida, seguro y servicio posventa propio.</p>
+                <p>Nuestro equipo te acompaña en todo el proceso: desde la primera prueba de conducción hasta la matriculación y el mantenimiento. Ven a conocernos y vive la experiencia Apex.</p>
+            </div>
+
+            <div class="listas">
+                <div class="bloque">
+                    <h3>Nuestros vehículos</h3>
+                    <ul>
+                        <li>Gama alta
+                            <ul>
+                                <li>Berlinas de lujo</li>
+                                <li>SUV premium</li>
+                                <li>Deportivos</li>
+                            </ul>
+                        </li>
+                        <li>Gama media
+                            <ul>
+                                <li>Compactos</li>
+                                <li>Familiares</li>
+                                <li>Híbridos y eléctricos</li>
+                            </ul>
+                        </li>
+                        <li>Seminuevos certificados</li>
+                    </ul>
+                </div>
+
+                <div class="bloque">
+                    <h3>Cómo comprar tu coche</h3>
+                    <ol>
+                        <li>Elige tu modelo
+                            <ol>
+                                <li>Consulta el catálogo online</li>
+                                <li>Compara versiones y precios</li>
+                            </ol>
+                        </li>
+                        <li>Prueba de conducción
+                            <ol>
+                                <li>Reserva tu cita</li>
+                                <li>Conduce el coche durante 30 minutos</li>
+                            </ol>
+                        </li>
+                        <li>Financiación y firma
+                            <ol>
+                                <li>Elige el plan de pago</li>
+                                <li>Firma el contrato</li>
+                            </ol>
+                        </li>
+                        <li>Entrega de llaves</li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <section class="seccion" id="galeria">
+            <h2>Nuestros modelos</h2>
+            <div class="galeria">
+                <img src="coche1.jpg" alt="Berlina de lujo negra">
+                <img src="coche2.jpg" alt="SUV premium">
+                <img src="coche3.jpg" alt="Deportivo rojo">
+                <img src="coche4.jpg" alt="Coche compacto">
+                <img src="coche5.jpg" alt="Berlina plateada">
+                <img src="coche6.jpg" alt="SUV familiar">
+                <img src="coche7.jpg" alt="Deportivo descapotable">
+                <img src="coche8.jpg" alt="Coche eléctrico">
+                <img src="coche9.png" alt="Coche híbrido">
+                <img src="coche10.jpg" alt="Berlina azul">
+                <img src="coche11.jpg" alt="SUV todoterreno">
+                <img src="coche12.jpg" alt="Coupé elegante">
+                <img src="coche13.jpg" alt="Familiar espacioso">
+                <img src="coche14.jpg" alt="Interior de lujo">
+                <img src="coche15.jpg" alt="Deportivo en carretera">
+                <img src="coche16.jpg" alt="Coche en el concesionario">
+            </div>
+        </section>
+
+        <section class="seccion" id="precios">
+            <h2>Precios</h2>
+            <table class="tabla">
+                <caption>Un poco sobre nuestros coches</caption>
+                <thead>
+                    <tr>
+                        <th>Modelo</th>
+                        <th>Gama</th>
+                        <th>Motor</th>
+                        <th>Potencia</th>
+                        <th>Precio</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Apex Berlina S</td><td>Alta</td><td>Gasolina</td><td>340 CV</td><td>78.900 €</td></tr>
+                    <tr><td>Apex SUV X</td><td>Alta</td><td>Híbrido</td><td>300 CV</td><td>69.500 €</td></tr>
+                    <tr><td>Apex Sport GT</td><td>Alta</td><td>Gasolina</td><td>450 CV</td><td>112.000 €</td></tr>
+                    <tr><td>Apex Urban</td><td>Media</td><td>Eléctrico</td><td>204 CV</td><td>38.900 €</td></tr>
+                    <tr><td>Apex Family</td><td>Media</td><td>Diésel</td><td>150 CV</td><td>31.500 €</td></tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="seccion" id="multimedia">
+            <h2>Multimedia</h2>
+
+            <div class="audio-caja">
+                <h3>Sonido de nuestro Apex sport GT</h3>
+                <audio controls>
+                    <source src="musica1.mp3" type="audio/mpeg">
+                    Tu navegador no admite el elemento de audio.
+                </audio>
+            </div>
+
+            <div class="videos">
+                <figure>
+                    <video controls muted>
+                        <source src="video1.mp4" type="video/mp4">
+                    </video>
+                </figure>
+                <figure>
+                    <video controls muted>
+                        <source src="video2.mp4" type="video/mp4">
+                    </video>
+                </figure>
+                <figure>
+                    <video controls muted>
+                        <source src="video3.mp4" type="video/mp4">
+                    </video>
+                </figure>
+            </div>
+        </section>
+
+        <section class="contacto-fondo" id="contacto">
+            <div class="seccion">
+                <h2>Contacto</h2>
+
+                <div class="contacto-grid">
+                    <form class="formulario">
+                        <label for="nombre">Nombre</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+
+                        <label for="email">Correo electrónico</label>
+                        <input type="email" id="email" name="email" placeholder="tucorreo@ejemplo.com" required>
+
+                        <label for="telefono">Teléfono</label>
+                        <input type="tel" id="telefono" name="telefono" placeholder="600 000 000">
+
+                        <label for="modelo">Modelo de interés</label>
+                        <select id="modelo" name="modelo">
+                            <option>Apex Berlina S</option>
+                            <option>Apex SUV X</option>
+                            <option>Apex Sport GT</option>
+                            <option>Apex Urban</option>
+                            <option>Apex Family</option>
+                        </select>
+
+                        <label for="mensaje">Mensaje</label>
+                        <textarea id="mensaje" name="mensaje" rows="4" placeholder="Cuéntanos qué buscas"></textarea>
+
+                        <div class="botones">
+                            <button type="submit" class="boton">Enviar</button>
+                            <button type="reset" class="boton boton-sec">Borrar</button>
+                        </div>
+                    </form>
+
+                    <div class="mapa">
+                        <iframe src="https://www.google.com/maps?q=Huércal-Overa,+Almeria&output=embed" title="Mapa de Apex Motors" loading="lazy" allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="pie">
+        <img src="logo2.jpg" alt="Segundo logotipo de Apex Motors" class="logo-icono">
+        <p>&copy; 2026 Apex Motors. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
